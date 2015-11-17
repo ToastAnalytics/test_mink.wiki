@@ -1,8 +1,8 @@
-Toast Analytics & Promotion 적용 방법 정리.
+# [Toast Analytics & Promotion FAQ]
+***
 
-# 상위
-## 공통
-### 세개짜리 title test
+## 시작하기
+### 공통
 * [Crash 발생시 조치방법](Crash 발생시 조치방법)
 * [API별 주요 Parameter 설명](API별 주요 Parameter 설명)
 
@@ -15,3 +15,4 @@ Toast Analytics & Promotion 적용 방법 정리.
 * [인벤토리 PromotiON 테스트](인벤토리 PromotiON 테스트)
 * [타겟 PromotiON 테스트](타겟 PromotiON 테스트)
 * [isPromotionAvailable() 함수의 결과가 False인 경우 확인항목](isPromotionAvailable() 함수의 결과가 False인 경우 확인항목)
+***
