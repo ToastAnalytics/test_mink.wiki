@@ -1,1 +1,1 @@
-https://github.com/ToastAnalytics/test_mink/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%A0%81%EC%9A%A9-TIP%5D
+적용 TIP
