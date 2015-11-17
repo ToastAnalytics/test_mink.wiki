@@ -11,3 +11,4 @@
 * [공통](https://github.com/ToastAnalytics/test_mink/wiki#%EA%B3%B5%ED%86%B5-1)
 * [커스텀이벤트](https://github.com/ToastAnalytics/test_mink/wiki#%EC%BB%A4%EC%8A%A4%ED%85%80%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 
+## [적용팁](https://github.com/ToastAnalytics/test_mink/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%A0%81%EC%9A%A9-TIP%5D)
