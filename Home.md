@@ -19,6 +19,7 @@
 * [앱 실행 직후 부터 지표가 추적되나요?](인벤토리 PromotiON 테스트)
 * [InitializeSDK 는 어느 시점에 해야 하나요? 지표추적시점과 연관이 있나요?](타겟 PromotiON 테스트)
 * [사용자 구분 설정(use logging userid flag)은 반드시 사업 담당자와 논의해주세요.](isPromotionAvailable() 함수의 결과가 False인 경우 확인항목)
+
 ### 지원환경
 * [SDK를 사용할 수 있는 최소 OS Version은 무엇인가요?](인벤토리 PromotiON 테스트)
 
