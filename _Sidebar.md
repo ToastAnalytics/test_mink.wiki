@@ -4,7 +4,9 @@
 
 
 
-## SDK적용
+## SDK적용(https://github.com/ToastAnalytics/test_mink/wiki#sdk%EC%A0%81%EC%9A%A9)
 * SDK연동전 고려사항
 * 지원환경
 * 환경설정
+
+
