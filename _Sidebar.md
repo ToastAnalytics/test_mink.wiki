@@ -1,5 +1,5 @@
 ## 시작하기
-* [공통](https://github.com/ToastAnalytics/test_mink/wiki#promotion)
+* [공통](https://github.com/ToastAnalytics/test_mink/wiki#%EA%B3%B5%ED%86%B5)
 
 
 ## SDK적용
