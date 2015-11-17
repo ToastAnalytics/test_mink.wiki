@@ -10,11 +10,21 @@
 
 ###계정 및 권한
 * [컴퍼니란 무엇이며 어디에 사용되는 건가요?](Store에서 가져온 상품 가격 정보를 tracePurhcase에서 사용하기)
-* 컴퍼니 생성은 아무나 할 수 있나요?](Campaign 적용하기)
+* [컴퍼니 생성은 아무나 할 수 있나요?](Campaign 적용하기)
 * [컴퍼니 생성자 권한을 다른 사람에게 이양할 수 있나요?](Unity로 제작된 Android게임에서 Campaign 노출 후 버튼이 클릭되지 않는 경우 조치방법)
 
-## Promotion
-* [인벤토리 PromotiON 테스트](인벤토리 PromotiON 테스트)
-* [타겟 PromotiON 테스트](타겟 PromotiON 테스트)
-* [isPromotionAvailable() 함수의 결과가 False인 경우 확인항목](isPromotionAvailable() 함수의 결과가 False인 경우 확인항목)
-***
+## SDK적용
+### SDK연동전 고려사항
+* [앱 실행 직후 부터 지표가 추적되나요?](인벤토리 PromotiON 테스트)
+* [InitializeSDK 는 어느 시점에 해야 하나요? 지표추적시점과 연관이 있나요?](타겟 PromotiON 테스트)
+* [사용자 구분 설정(use logging userid flag)은 반드시 사업 담당자와 논의해주세요.](isPromotionAvailable() 함수의 결과가 False인 경우 확인항목)
+### 지원환경
+* [SDK를 사용할 수 있는 최소 OS Version은 무엇인가요?](인벤토리 PromotiON 테스트)
+
+## 분석/지표
+### 공통
+* [국가의 기준은 무엇인가요?](인벤토리 PromotiON 테스트)
+* ['글로벌 서비스를 하고 있습니다. Analytics 에서 보여주는 환율 계산의 기준은 어떻게 되나요?](인벤토리 PromotiON 테스트)
+### 커스텀이벤트
+* [커스텀 이벤트 로그 수집을 위해 어떤 작업을 해야 하나요?](인벤토리 PromotiON 테스트)
+* [커스텀 이벤트 기능은 언제 사용하나요? ](인벤토리 PromotiON 테스트)
